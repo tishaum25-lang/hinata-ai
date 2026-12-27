@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HINATA AI</string>
+    <string name="accessibility_desc">Allows HINATA AI to help you tap, scroll, type, and navigate on screen with your permission.</string>
+</resources>

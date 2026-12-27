@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.hinata.ai.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.hinata.ai.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.hinata.ai.app-debug-32:/xml_accessibility_service_config.xml.flat",
+        "source": "com.hinata.ai.app-main-34:/xml/accessibility_service_config.xml"
+    }
+]
